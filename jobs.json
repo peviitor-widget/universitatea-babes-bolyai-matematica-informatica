@@ -1,20 +1,197 @@
 [
   {
-    "url": "https://www.e-vortech.com/career#it-operations-support",
-    "title": "IT Operations Support",
-    "company": "E-VORTECH HOLDINGS S.R.L.",
+    "url": "https://www.inoveo.ro/jobs/web-developer-jr",
+    "title": "Jr Web Developer",
+    "company": "INOVEO CONCEPT SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.554Z",
+    "status": "scraped",
+    "tags": [
+      "programare web",
+      "web design"
+    ],
+    "matchPercentage": 90,
+    "reason": "Poziție junior de dezvoltare web care folosește direct programarea web și designul adaptiv."
+  },
+  {
+    "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T8591565",
+    "title": "Cloud Data Engineer Bucharest",
+    "company": "BEARINGPOINT SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T07:36:07Z",
+    "date": "2026-11-29T21:16:40.494Z",
     "status": "scraped",
     "tags": [
-      "administrare sisteme",
-      "securitate retele"
+      "Big Data",
+      "cloud"
     ],
-    "matchPercentage": 75,
-    "reason": "Rolul de suport IT pentru operarea studioului foloseste administrarea sistemelor si securitatea retelelor, la nivel entry."
+    "matchPercentage": 85,
+    "reason": "Inginerie de date în cloud, cu Big Data, analiză și vizualizare, la nivel mid."
+  },
+  {
+    "url": "https://vision.ro/careers/infrastructure-devops",
+    "title": "Full time Infrastructure &amp; DevOps Engineer Bucharest, Romania",
+    "company": "VISION TECHNOLOGY DEVELOPMENT SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.519Z",
+    "status": "scraped",
+    "tags": [
+      "DevOps",
+      "cloud"
+    ],
+    "matchPercentage": 85,
+    "reason": "Inginer Infrastructure & DevOps fără cerințe de senioritate, cu automatizări cloud și AI."
+  },
+  {
+    "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T8745176",
+    "title": "Azure DevOps Engineer - AI Platform Deployments",
+    "company": "BEARINGPOINT SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.492Z",
+    "status": "scraped",
+    "tags": [
+      "DevOps",
+      "AI generativ"
+    ],
+    "matchPercentage": 85,
+    "reason": "Inginer Azure DevOps pentru deployment de platformă AI, fără cerințe de senioritate."
+  },
+  {
+    "url": "https://apply.workable.com/j/3E7CE862F5",
+    "title": "Android Software Engineer | Garmin Connect Team",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.545Z",
+    "status": "scraped",
+    "tags": [
+      "Android",
+      "mobile"
+    ],
+    "matchPercentage": 85,
+    "reason": "Dezvoltare de aplicații Android, domeniu direct din competențele mele, fără indicare de senioritate."
+  },
+  {
+    "url": "https://apply.workable.com/j/6489AF3DC8",
+    "title": "Android Software Engineer | Garmin Labs | 2 roles",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.545Z",
+    "status": "scraped",
+    "tags": [
+      "Android",
+      "IoT"
+    ],
+    "matchPercentage": 85,
+    "reason": "Dezvoltare de aplicații Android la Garmin Labs, potrivit competențelor de mobile și IoT."
+  },
+  {
+    "url": "https://www.inoveo.ro/jobs/web-developer",
+    "title": "Web Developer",
+    "company": "INOVEO CONCEPT SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.554Z",
+    "status": "scraped",
+    "tags": [
+      "programare web",
+      "web design"
+    ],
+    "matchPercentage": 82,
+    "reason": "Dezvoltare de site-uri la nivel entry/junior, fără cerințe de senioritate, în domeniul programării web."
+  },
+  {
+    "url": "https://apply.workable.com/j/B70B20AF1D",
+    "title": "Java Software Engineer | Marine Cloud",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.545Z",
+    "status": "scraped",
+    "tags": [
+      "inginerie software",
+      "cloud"
+    ],
+    "matchPercentage": 82,
+    "reason": "Inginer software Java în domeniul cloud, fără indicii de senioritate în titlu sau descriere."
+  },
+  {
+    "url": "https://www.webdesk.ro/cariere/web-designer",
+    "title": "Job Web Designer",
+    "company": "WEBDESK AGENCY S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.551Z",
+    "status": "scraped",
+    "tags": [
+      "web design",
+      "programare web"
+    ],
+    "matchPercentage": 80,
+    "reason": "Rol de web designer la început de carieră, aliniat competenței de web design adaptiv."
+  },
+  {
+    "url": "https://phpjobs.ro/jobs/3147806455971360-full-stack-web-developer-with-php",
+    "title": "Full-Stack Web Developer with PHP",
+    "company": "PHPJOBS S.R.L.",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.550Z",
+    "status": "scraped",
+    "tags": [
+      "programare web",
+      "design patterns"
+    ],
+    "matchPercentage": 80,
+    "reason": "Dezvoltare full-stack web la nivel mid (~3 ani PHP), cu design patterns și testare software."
+  },
+  {
+    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bucharest/DevOps-Engineer_R00361914",
+    "title": "AWS DevOps Engineer",
+    "company": "BESTJOBS RECRUTARE SA",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.111Z",
+    "status": "scraped",
+    "tags": [
+      "DevOps",
+      "cloud"
+    ],
+    "matchPercentage": 80,
+    "reason": "Rol AWS DevOps cu circa 3 ani experiență, în limita nivelului mid acceptat."
   }
 ]
