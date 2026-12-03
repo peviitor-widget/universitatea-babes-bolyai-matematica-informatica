@@ -8,14 +8,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
+    "date": "2026-12-02T01:50:37.348Z",
     "status": "scraped",
     "tags": [
-      "deep learning",
-      "computer vision"
+      "Deep Learning",
+      "Computer Vision"
     ],
-    "matchPercentage": 95,
-    "reason": "Working student in deep learning si data science pentru retele neuronale si computer vision, potrivire directa."
+    "matchPercentage": 96,
+    "reason": "Rol de working student în Deep Learning și Data Science, cu proiectare și antrenare de rețele neurale pentru cazuri ADAS."
+  },
+  {
+    "url": "https://www.awebdesign.ro/job/programator-php-junior",
+    "title": "Programator PHP Junior",
+    "company": "AWEB DESIGN SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.541Z",
+    "status": "scraped",
+    "tags": [
+      "Programare web",
+      "Inginerie software"
+    ],
+    "matchPercentage": 90,
+    "reason": "Poziția de programator PHP junior se potrivește direct cu dezvoltarea web și nivelul de experiență căutat."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149562729-ai-and-cloud-development-engineer-remote",
@@ -26,14 +44,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
+    "date": "2026-12-02T01:50:37.348Z",
     "status": "scraped",
     "tags": [
-      "AI/ML",
-      "cloud"
+      "AI",
+      "cloud computing"
+    ],
+    "matchPercentage": 90,
+    "reason": "Dezvoltare AI si cloud cu Google AgentSpace, potrivire directa cu AI si cloud."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
+    "title": "Working Student Embedded ADAS Software",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T01:50:37.348Z",
+    "status": "scraped",
+    "tags": [
+      "Computer Vision",
+      "Deep Learning"
     ],
     "matchPercentage": 88,
-    "reason": "AI and cloud development engineer directly uses AI/ML and cloud competences at an appropriate level."
+    "reason": "Rol de working student pentru software ADAS embedded, cu dezvoltare și mentenanță de componente AI și computer vision."
   },
   {
     "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T8464373",
@@ -51,95 +87,7 @@
       "cloud"
     ],
     "matchPercentage": 85,
-    "reason": "Internship in inginerie software pe ciclul complet de dezvoltare cu tehnologii cloud, la nivel potrivit."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
-    "title": "Working Student Embedded ADAS Software",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
-    "status": "scraped",
-    "tags": [
-      "computer vision",
-      "embedded"
-    ],
-    "matchPercentage": 85,
-    "reason": "Working student pentru componente AI/computer vision pe hardware embedded, domeniu si nivel potrivite."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3294742",
-    "title": "PROGRAMATOR",
-    "company": "SOBIS SOLUTIONS SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-30T17:29:44.584Z",
-    "status": "scraped",
-    "tags": [
-      "inginerie software",
-      "design patterns"
-    ],
-    "matchPercentage": 78,
-    "reason": ".NET/C# cu SQL Server, design patterns și Git se potrivesc dezvoltării software la nivel junior."
-  },
-  {
-    "url": "https://apply.workable.com/j/B70B20AF1D",
-    "title": "Java Software Engineer | Marine Cloud",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-01T22:04:12.443Z",
-    "status": "scraped",
-    "tags": [
-      "cloud computing",
-      "inginerie software"
-    ],
-    "matchPercentage": 75,
-    "reason": "Java pentru echipe cloud/marine, combină inginerie software cu cloud computing."
-  },
-  {
-    "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/CDSClear-Web-Quality-Assurance-Engineer_R0121354-1",
-    "title": "CDSClear Java Software Development Engineer in Test",
-    "company": "LSEG BUSINESS SERVICES RM S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:53:05.697Z",
-    "status": "scraped",
-    "tags": [
-      "testare software",
-      "inginerie software"
-    ],
-    "matchPercentage": 75,
-    "reason": "Java software development engineer in test matches software engineering and testing competences at a suitable level."
-  },
-  {
-    "url": "https://apply.workable.com/j/06BAF3AE3A",
-    "title": "Data Scientist",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-01T22:04:12.443Z",
-    "status": "scraped",
-    "tags": [
-      "machine learning",
-      "metode statistice"
-    ],
-    "matchPercentage": 75,
-    "reason": "Data Scientist folosind direct machine learning și analiză statistică a datelor."
+    "reason": "Internship de inginerie software cu tehnologii cloud și dezvoltare de produs, direct aliniat competențelor și nivelului căutat."
   },
   {
     "url": "https://apply.workable.com/j/3E7CE862F5",
@@ -150,13 +98,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-01T22:04:12.443Z",
+    "date": "2026-12-02T03:34:20.275Z",
     "status": "scraped",
     "tags": [
-      "aplicatii mobile"
+      "aplicatii mobile",
+      "inginerie software"
     ],
-    "matchPercentage": 72,
-    "reason": "Dezvoltare aplicații Android, potrivită competențelor de aplicații mobile."
+    "matchPercentage": 85,
+    "reason": "Dezvoltare de aplicatii Android, potrivit cu competentele de aplicatii mobile."
   },
   {
     "url": "https://apply.workable.com/j/6489AF3DC8",
@@ -167,192 +116,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-01T22:04:12.443Z",
+    "date": "2026-12-02T03:34:20.275Z",
     "status": "scraped",
     "tags": [
-      "aplicatii mobile"
+      "aplicatii mobile",
+      "inginerie software"
     ],
-    "matchPercentage": 72,
-    "reason": "Dezvoltare aplicații Android, potrivită competențelor de aplicații mobile."
+    "matchPercentage": 85,
+    "reason": "Dezvoltare Android in echipa Garmin Labs, relevant pentru mobile si software."
   },
   {
-    "url": "https://apply.workable.com/j/7A964D1FBB",
-    "title": "Java Software Engineer | Garmin Connect Team",
+    "url": "https://apply.workable.com/j/06BAF3AE3A",
+    "title": "Data Scientist",
     "company": "GARMIN SERV SRL",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-01T22:04:12.443Z",
+    "date": "2026-12-02T03:34:20.275Z",
     "status": "scraped",
     "tags": [
-      "inginerie software",
-      "sisteme distribuite"
-    ],
-    "matchPercentage": 72,
-    "reason": "Inginerie software Java pentru servicii backend, potrivită profilului."
-  },
-  {
-    "url": "https://www.awebdesign.ro/job/programator-php-junior",
-    "title": "Programator PHP Junior",
-    "company": "AWEB DESIGN SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.541Z",
-    "status": "scraped",
-    "tags": [
-      "programare web"
-    ],
-    "matchPercentage": 70,
-    "reason": "Dezvoltare web PHP/MySQL la nivel junior, direct pe competențele de programare web."
-  },
-  {
-    "url": "https://apply.workable.com/j/4274AA315B",
-    "title": "Software Quality Engineer | ERP Team",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-01T22:04:12.443Z",
-    "status": "scraped",
-    "tags": [
-      "testare software",
-      "calitatea software"
-    ],
-    "matchPercentage": 70,
-    "reason": "Inginer de calitate software/ERP, potrivit competențelor de testare și calitate software."
-  },
-  {
-    "url": "https://holisun.com/cariere/program-internship",
-    "title": "Program Internship",
-    "company": "HOLISUN SRL",
-    "location": [
-      "Baia Mare",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.576Z",
-    "status": "scraped",
-    "tags": [
-      "web development",
-      "data warehouse"
-    ],
-    "matchPercentage": 70,
-    "reason": "Internship intr-o firma de dezvoltare software, web si data warehouse, domeniu partial relevant."
-  },
-  {
-    "url": "https://jobs.borgdesign.ro/#pos_1",
-    "title": "Senior Web Developer",
-    "company": "BORG DESIGN SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:36:29.904Z",
-    "status": "scraped",
-    "tags": [
-      "web development",
-      ".NET"
-    ],
-    "matchPercentage": 70,
-    "reason": "Desi titlul spune Senior, continutul este pentru studenti/absolventi la dezvoltare web .NET, nivel junior."
-  },
-  {
-    "url": "https://jobs.borgdesign.ro/#pos_2",
-    "title": "Junior Web Developer",
-    "company": "BORG DESIGN SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:36:29.904Z",
-    "status": "scraped",
-    "tags": [
-      "web development",
-      ".NET"
-    ],
-    "matchPercentage": 70,
-    "reason": "Dezvoltare web .NET pentru studenti/absolventi, nivel junior si domeniu partial relevant."
-  },
-  {
-    "url": "https://axon-soft.com/qa-automation/",
-    "title": "QA Automation Engineer",
-    "company": "AXON SOFT SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:51:41.125Z",
-    "status": "scraped",
-    "tags": [
-      "testare software",
-      "verificare si validare"
-    ],
-    "matchPercentage": 70,
-    "reason": "QA Automation role directly applies software testing, verification and validation competences at a mid level."
-  },
-  {
-    "url": "https://mercury.ro/career/full-empoyment/statistician-data-scientist",
-    "title": "Statistician, Data Scientist",
-    "company": "MERCURY SERVICE SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-01T22:04:12.444Z",
-    "status": "scraped",
-    "tags": [
-      "metode statistice",
+      "machine learning",
       "data mining"
     ],
-    "matchPercentage": 68,
-    "reason": "Rol de data scientist/statistician care valorifică metode statistice computaționale și data mining."
-  },
-  {
-    "url": "https://apply.workable.com/j/1252453CFA",
-    "title": "Site Reliability Engineer | DevSecOps Team",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-01T22:04:12.443Z",
-    "status": "scraped",
-    "tags": [
-      "DevOps",
-      "Cloud Computing"
-    ],
-    "matchPercentage": 68,
-    "reason": "Site Reliability/DevSecOps role uses cloud, automation and infrastructure competences directly, at a non-senior level."
-  },
-  {
-    "url": "https://nextus.ro/en/careers/laravel-and-vuejs-developer-part-time-project-based",
-    "title": "Programator Laravel si Vue.JS (part-time/project based)",
-    "company": "NEXTUS SOLUTIONS SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.551Z",
-    "status": "scraped",
-    "tags": [
-      "programare web",
-      "web design adaptiv"
-    ],
-    "matchPercentage": 66,
-    "reason": "Dezvoltare web Laravel/Vue potrivită competențelor de programare web și flexibilă part-time."
+    "matchPercentage": 85,
+    "reason": "Data Scientist foloseste direct ML si metode statistice, nivel potrivit pentru absolvent."
   },
   {
     "url": "https://dakai.ro/jobs/detail/programator-junior-4",
@@ -366,63 +155,117 @@
     "date": "2026-11-29T21:16:40.543Z",
     "status": "scraped",
     "tags": [
-      "aplicatii business",
-      "programare web"
+      "Inginerie software",
+      "Programare web"
     ],
-    "matchPercentage": 65,
-    "reason": "Dezvoltare Odoo ERP junior, apropiată de aplicații de business și programare web."
+    "matchPercentage": 82,
+    "reason": "Rolul de programator junior implică dezvoltare și mentenanță software, fiind potrivit pentru nivelul tău și competențele de inginerie software."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150104699-working-student-production-it",
-    "title": "Working Student Production IT",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://apply.workable.com/j/B70B20AF1D",
+    "title": "Java Software Engineer | Marine Cloud",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T03:34:20.275Z",
+    "status": "scraped",
+    "tags": [
+      "cloud computing",
+      "inginerie software"
+    ],
+    "matchPercentage": 82,
+    "reason": "Dezvoltare Java pentru servicii cloud marine, relevant pentru software si cloud."
+  },
+  {
+    "url": "https://apply.workable.com/j/7A964D1FBB",
+    "title": "Java Software Engineer | Garmin Connect Team",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T03:34:20.275Z",
+    "status": "scraped",
+    "tags": [
+      "inginerie software",
+      "Java"
+    ],
+    "matchPercentage": 80,
+    "reason": "Dezvoltare software Java pentru platforma Garmin Connect, potrivit cu ingineria software."
+  },
+  {
+    "url": "https://www.fiveplus.ro/en/company/careers/front-end-medium-level",
+    "title": "Front-End – medium level",
+    "company": "FIVEPLUS SOLUTIONS SRL",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
+    "date": "2026-11-29T20:57:48.580Z",
     "status": "scraped",
     "tags": [
-      "IT infrastructure",
-      "systems administration"
+      "programare web",
+      "web design"
     ],
-    "matchPercentage": 65,
-    "reason": "Working student in IT de productie cu infrastructura IT si proiecte, partial relevant pentru cloud/infrastructura."
+    "matchPercentage": 78,
+    "reason": "Rol de front-end potrivit pentru dezvoltare web, cu nivel mediu acceptabil și sarcini direct relevante."
   },
   {
-    "url": "https://jobs.borgdesign.ro/#pos_10",
-    "title": "SQL Developer",
-    "company": "BORG DESIGN SRL",
+    "url": "https://holisun.com/cariere/program-internship",
+    "title": "Program Internship",
+    "company": "HOLISUN SRL",
+    "location": [
+      "Baia Mare",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.576Z",
+    "status": "scraped",
+    "tags": [
+      "dezvoltare software",
+      "web"
+    ],
+    "matchPercentage": 75,
+    "reason": "Program de internship în dezvoltare software, web și data warehouse, relevant pentru profilul tehnic și nivelul de intrare."
+  },
+  {
+    "url": "https://apply.workable.com/j/93AABAA821",
+    "title": "Embedded C Software Engineer | Aviation",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T03:34:20.275Z",
+    "status": "scraped",
+    "tags": [
+      "programare C",
+      "IoT"
+    ],
+    "matchPercentage": 70,
+    "reason": "Dezvoltare software embedded in C, potrivit partial cu programarea orientata spre performanta si IoT."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Toolkit-Consultant--Sophis_REQ0926_0037445",
+    "title": "Toolkit Consultant, Sophis",
+    "company": "FINASTRA ROMANIA S.R.L.",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:36:29.904Z",
+    "date": "2026-12-02T12:00:55.239Z",
     "status": "scraped",
     "tags": [
-      "SQL",
-      "database"
+      "inginerie software",
+      "cerinte"
     ],
     "matchPercentage": 65,
-    "reason": "Dezvoltare SQL si baze de date la nivel junior, partial relevant pentru competentele de date."
-  },
-  {
-    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Database-Engineer_R0340640-1",
-    "title": "Database Engineer",
-    "company": "THALES DIS ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-10-06T00:00:00Z",
-    "status": "scraped",
-    "tags": [
-      "Cloud Computing",
-      "DevOps"
-    ],
-    "matchPercentage": 63,
-    "reason": "Database engineering with administration, tuning, HA/DR and deployment automation fits cloud/infrastructure and DevOps competences."
+    "reason": "Dezvoltare de componente software cu traducerea cerintelor in solutii tehnice, potrivire partiala pe inginerie software."
   }
 ]
