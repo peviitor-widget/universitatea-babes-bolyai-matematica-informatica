@@ -8,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
+    "date": "2026-12-06T15:28:18.525Z",
     "status": "scraped",
     "tags": [
-      "inteligenta artificiala",
-      "cloud computing"
+      "AI generative",
+      "cloud"
     ],
-    "matchPercentage": 90,
-    "reason": "Dezvoltare AI și cloud pentru Google AgentSpace, potrivire directă pe AI și cloud computing."
+    "matchPercentage": 88,
+    "reason": "Rol de dezvoltare AI și cloud, direct relevant pentru soluții AI generative și arhitectură cloud."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
@@ -26,85 +26,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.787Z",
+    "date": "2026-12-06T15:28:18.524Z",
     "status": "scraped",
     "tags": [
-      "computer vision",
-      "machine learning"
+      "Computer Vision",
+      "Machine Learning"
     ],
-    "matchPercentage": 82,
-    "reason": "Rol de student cu dezvoltare de componente AI si computer vision pe hardware embedded."
-  },
-  {
-    "url": "https://jobs.borgdesign.ro/#pos_2",
-    "title": "Junior Web Developer",
-    "company": "BORG DESIGN SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:18:25.556Z",
-    "status": "scraped",
-    "tags": [
-      "programare web",
-      "inginerie software"
-    ],
-    "matchPercentage": 78,
-    "reason": "Dezvoltator web junior foloseste direct competentele de programare web si inginerie software."
-  },
-  {
-    "url": "https://axon-soft.com/qa-automation/",
-    "title": "QA Automation Engineer",
-    "company": "AXON SOFT SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:26:15.220Z",
-    "status": "scraped",
-    "tags": [
-      "testare software",
-      "automatizare"
-    ],
-    "matchPercentage": 72,
-    "reason": "Testare automata pe platforme financiare, nivel mid cu 3+ ani, potrivit pe testare software."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Toolkit-Consultant--Sophis_REQ0926_0037445",
-    "title": "Toolkit Consultant, Sophis",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:29:32.514Z",
-    "status": "scraped",
-    "tags": [
-      "inginerie software",
-      "dezvoltare software"
-    ],
-    "matchPercentage": 68,
-    "reason": "Dezvoltare de componente software custom cu toolkit, potrivire partiala pe inginerie software."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158482969-working-student-production-digitalization",
-    "title": "Working Student - Production Digitalization",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
-    "status": "scraped",
-    "tags": [
-      "dezvoltare software",
-      "automatizare"
-    ],
-    "matchPercentage": 66,
-    "reason": "Dezvoltare de soluții digitale, automatizări și dashboard-uri pentru producție, potrivire parțială pe software și automatizare."
+    "matchPercentage": 84,
+    "reason": "Rol de working student axat pe componente AI și computer vision pentru ADAS, potrivit direct competențelor și nivelului tău."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3405976",
@@ -115,13 +44,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:14:01.688Z",
+    "date": "2026-12-06T15:16:46.578Z",
     "status": "scraped",
     "tags": [
-      "inginerie software"
+      "inginerie software",
+      "programare"
     ],
-    "matchPercentage": 65,
-    "reason": "Rol de programator entry-level (sub 3 ani) care se incadreaza in dezvoltare software, desi descrierea sarcinilor lipseste."
+    "matchPercentage": 70,
+    "reason": "Rol de programare entry-level potrivit domeniului software, cu experienta sub 3 ani."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3461671",
@@ -132,101 +62,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:20:12.255Z",
-    "status": "scraped",
-    "tags": [
-      "inginerie software"
-    ],
-    "matchPercentage": 65,
-    "reason": "Rol de programator ajutor entry-level (sub 3 ani) din domeniul dezvoltarii software, desi fara detalii de sarcini."
-  },
-  {
-    "url": "https://apply.workable.com/j/FACE37AC40",
-    "title": "Manual QA Engineer (Mid-Level)",
-    "company": "SEDONA DIGITAL S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:23:11.884Z",
-    "status": "scraped",
-    "tags": [
-      "testare software",
-      "calitatea software"
-    ],
-    "matchPercentage": 65,
-    "reason": "QA manual mid-level foloseste direct competentele de testare si calitate software."
-  },
-  {
-    "url": "https://jobs.borgdesign.ro/#pos_10",
-    "title": "SQL Developer",
-    "company": "BORG DESIGN SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:18:25.556Z",
-    "status": "scraped",
-    "tags": [
-      "Big Data",
-      "data mining"
-    ],
-    "matchPercentage": 62,
-    "reason": "Rol junior de SQL developer aplica partial competentele de baze de date si prelucrare de date."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Technical-Consultant--Sophis_REQ0926_0037444",
-    "title": "Technical Consultant, Sophis",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:29:32.514Z",
-    "status": "scraped",
-    "tags": [
-      "DevOps",
-      "cloud"
-    ],
-    "matchPercentage": 62,
-    "reason": "Configurare, scripturi, monitorizare si orchestrare de medii, apropiat de DevOps si infrastructura cloud."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Junior-Technical-Consultant--Kondor_REQ0526_0037361",
-    "title": "Junior Technical Consultant, Kondor",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:29:32.514Z",
+    "date": "2026-12-06T15:15:42.786Z",
     "status": "scraped",
     "tags": [
       "inginerie software",
-      "cloud computing"
+      "programare"
     ],
-    "matchPercentage": 60,
-    "reason": "Consultant tehnic junior pentru implementare si configurare de sisteme, cu baza pe arhitectura si baze de date, potrivire partiala."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150104699-working-student-production-it",
-    "title": "Working Student Production IT",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
-    "status": "scraped",
-    "tags": [
-      "administrarea sistemelor",
-      "cloud"
-    ],
-    "matchPercentage": 60,
-    "reason": "Working student in IT de productie acopera partial infrastructura si administrarea sistemelor."
+    "matchPercentage": 70,
+    "reason": "Rol de programator ajutor entry-level in domeniul dezvoltarii software."
   },
   {
     "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Engineering-Support-Advisor_REQ1026_0037504",
@@ -237,13 +80,67 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:29:32.514Z",
+    "date": "2026-12-06T15:31:44.359Z",
     "status": "scraped",
     "tags": [
-      "testare software",
-      "suport tehnic"
+      "inginerie software",
+      "testare software"
     ],
-    "matchPercentage": 60,
-    "reason": "Specialist tehnic entry-level cu competențe de dezvoltator, rezolvare de incidente și testare software."
+    "matchPercentage": 68,
+    "reason": "Rol entry-level de suport tehnic software cu competențe de dezvoltare și testare pentru produse financiare."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bengaluru/Senior-DevOps-Platform-Engineer_REQ0626_0037453",
+    "title": "Senior DevOps Platform Engineer",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:31:44.359Z",
+    "status": "scraped",
+    "tags": [
+      "DevOps",
+      "cloud"
+    ],
+    "matchPercentage": 68,
+    "reason": "DevOps/platform engineering se aliniază cu cloud/DevOps, dar rolul este senior și presupune experiență solidă."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Data-Securiry-Engineer_REQ0826_0037390-1",
+    "title": "Data Security Engineer",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:31:44.359Z",
+    "status": "scraped",
+    "tags": [
+      "securitate",
+      "criptografie"
+    ],
+    "matchPercentage": 65,
+    "reason": "Inginerie de securitate a datelor (criptare, management chei) se potrivește parțial profilului, dar nivelul 4-6 ani și focus enterprise e peste entry/junior."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Junior-Technical-Consultant--Kondor_REQ0526_0037361",
+    "title": "Junior Technical Consultant, Kondor",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:31:44.359Z",
+    "status": "scraped",
+    "tags": [
+      "arhitectura cloud",
+      "inginerie software"
+    ],
+    "matchPercentage": 63,
+    "reason": "Consultant tehnic junior pentru implementare software, integrare si baze de date, potrivire partiala."
   }
 ]
