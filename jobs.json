@@ -1,5 +1,41 @@
 [
   {
+    "url": "https://www.linnify.com/open-positions/ai-engineer",
+    "title": "AI Engineer",
+    "company": "LINNIFY SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T09:05:28Z",
+    "status": "scraped",
+    "tags": [
+      "AI generativ",
+      "LLM"
+    ],
+    "matchPercentage": 88,
+    "reason": "AI Engineer pe LLM, agentic AI si RAG, potrivit domeniului si nivelului."
+  },
+  {
+    "url": "https://jobs.borgdesign.ro/#pos_2",
+    "title": "Junior Web Developer",
+    "company": "BORG DESIGN SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:41:30.104Z",
+    "status": "scraped",
+    "tags": [
+      "programare web",
+      "inginerie software"
+    ],
+    "matchPercentage": 86,
+    "reason": "Poziție junior de web developer cu dezvoltare .NET/C# pentru aplicații web, aliniată direct cu competențele de programare web și inginerie software."
+  },
+  {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149562729-ai-and-cloud-development-engineer-remote",
     "title": "AI and Cloud Development Engineer - Remote",
     "company": "ROBERT BOSCH SRL",
@@ -8,14 +44,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.525Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
-      "AI generative",
-      "cloud"
+      "AI",
+      "Cloud"
     ],
-    "matchPercentage": 88,
-    "reason": "Rol de dezvoltare AI și cloud, direct relevant pentru soluții AI generative și arhitectură cloud."
+    "matchPercentage": 85,
+    "reason": "Dezvoltare AI si cloud cu LLM/agent, direct pe competentele tale si nivel potrivit."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
@@ -26,32 +62,65 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
-      "Computer Vision",
-      "Machine Learning"
+      "computer vision",
+      "machine learning"
     ],
-    "matchPercentage": 84,
-    "reason": "Rol de working student axat pe componente AI și computer vision pentru ADAS, potrivit direct competențelor și nivelului tău."
+    "matchPercentage": 85,
+    "reason": "Working student pe AI/computer vision embedded pentru ADAS, nivel si domeniu potrivite."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3405976",
-    "title": "PROGRAMATOR AJUTOR",
-    "company": "SOBIS AP S.R.L.",
+    "url": "https://allcloud.io/careers/co/professional-services/58.472/devops-engineer-hebrew-speaker/",
+    "title": "DevOps Engineer (Hebrew Speaker)",
+    "company": "ALLCLOUD ROMANIA SRL",
     "location": [
-      "SIBIU",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:16:46.578Z",
+    "date": "2026-12-08T09:37:32Z",
     "status": "scraped",
     "tags": [
-      "inginerie software",
-      "programare"
+      "DevOps",
+      "Cloud"
     ],
-    "matchPercentage": 70,
-    "reason": "Rol de programare entry-level potrivit domeniului software, cu experienta sub 3 ani."
+    "matchPercentage": 72,
+    "reason": "Rol DevOps pe AWS cu automatizare și infrastructură cloud, potrivit domeniului tău, dar nivelul nu este explicit junior și cere experiență practică."
+  },
+  {
+    "url": "https://apply.workable.com/j/FACE37AC40",
+    "title": "Manual QA Engineer (Mid-Level)",
+    "company": "SEDONA DIGITAL S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:48:38.083Z",
+    "status": "scraped",
+    "tags": [
+      "testare software",
+      "inginerie software"
+    ],
+    "matchPercentage": 68,
+    "reason": "Rol de QA manual mid-level relevant pentru testare software, dar implicarea tehnică este mai limitată decât dezvoltarea sau automatizarea."
+  },
+  {
+    "url": "https://allcloud.io/careers/co/professional-services/EC.379/data-engineer-hebrew-speaker/",
+    "title": "Data Engineer (Hebrew Speaker)",
+    "company": "ALLCLOUD ROMANIA SRL",
+    "location": [
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T09:37:32Z",
+    "status": "scraped",
+    "tags": [
+      "Big Data",
+      "Cloud"
+    ],
+    "matchPercentage": 68,
+    "reason": "Rol de Data Engineer pe AWS cu ETL/ELT și platforme de date cloud, parțial aliniat competențelor tale, dar nivelul real rămâne neclar și orientat spre producție."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3461671",
@@ -65,82 +134,26 @@
     "date": "2026-12-06T15:15:42.786Z",
     "status": "scraped",
     "tags": [
-      "inginerie software",
-      "programare"
-    ],
-    "matchPercentage": 70,
-    "reason": "Rol de programator ajutor entry-level in domeniul dezvoltarii software."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Engineering-Support-Advisor_REQ1026_0037504",
-    "title": "Associate Engineering Support Advisor",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:31:44.359Z",
-    "status": "scraped",
-    "tags": [
-      "inginerie software",
-      "testare software"
-    ],
-    "matchPercentage": 68,
-    "reason": "Rol entry-level de suport tehnic software cu competențe de dezvoltare și testare pentru produse financiare."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bengaluru/Senior-DevOps-Platform-Engineer_REQ0626_0037453",
-    "title": "Senior DevOps Platform Engineer",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:31:44.359Z",
-    "status": "scraped",
-    "tags": [
-      "DevOps",
-      "cloud"
-    ],
-    "matchPercentage": 68,
-    "reason": "DevOps/platform engineering se aliniază cu cloud/DevOps, dar rolul este senior și presupune experiență solidă."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Data-Securiry-Engineer_REQ0826_0037390-1",
-    "title": "Data Security Engineer",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:31:44.359Z",
-    "status": "scraped",
-    "tags": [
-      "securitate",
-      "criptografie"
-    ],
-    "matchPercentage": 65,
-    "reason": "Inginerie de securitate a datelor (criptare, management chei) se potrivește parțial profilului, dar nivelul 4-6 ani și focus enterprise e peste entry/junior."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Junior-Technical-Consultant--Kondor_REQ0526_0037361",
-    "title": "Junior Technical Consultant, Kondor",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:31:44.359Z",
-    "status": "scraped",
-    "tags": [
-      "arhitectura cloud",
       "inginerie software"
     ],
-    "matchPercentage": 63,
-    "reason": "Consultant tehnic junior pentru implementare software, integrare si baze de date, potrivire partiala."
+    "matchPercentage": 64,
+    "reason": "Poziție entry-level de programare la companie software, potrivită ca nivel, dar anunțul nu specifică sarcinile tehnice."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3405976",
+    "title": "PROGRAMATOR AJUTOR",
+    "company": "SOBIS AP S.R.L.",
+    "location": [
+      "SIBIU",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:31:12.331Z",
+    "status": "scraped",
+    "tags": [
+      "inginerie software"
+    ],
+    "matchPercentage": 62,
+    "reason": "Rol entry-level de programare potrivit ca nivel, dar descrierea este vagă și nu detaliază tehnologii sau sarcini tehnice concrete."
   }
 ]
