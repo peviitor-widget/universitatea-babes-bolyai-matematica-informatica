@@ -1,21 +1,21 @@
 [
   {
-    "url": "https://www.linnify.com/open-positions/ai-engineer",
-    "title": "AI Engineer",
-    "company": "LINNIFY SRL",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
+    "title": "Working Student Embedded ADAS Software",
+    "company": "ROBERT BOSCH SRL",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T09:05:28Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
-      "AI generativ",
-      "LLM"
+      "Computer Vision",
+      "Embedded AI"
     ],
-    "matchPercentage": 88,
-    "reason": "AI Engineer pe LLM, agentic AI si RAG, potrivit domeniului si nivelului."
+    "matchPercentage": 90,
+    "reason": "Poziție de working student în software embedded ADAS cu AI/computer vision, potrivită direct profilului tehnic și nivelului."
   },
   {
     "url": "https://jobs.borgdesign.ro/#pos_2",
@@ -26,14 +26,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:41:30.104Z",
+    "date": "2026-12-08T17:48:08.779Z",
     "status": "scraped",
     "tags": [
       "programare web",
       "inginerie software"
     ],
-    "matchPercentage": 86,
-    "reason": "Poziție junior de web developer cu dezvoltare .NET/C# pentru aplicații web, aliniată direct cu competențele de programare web și inginerie software."
+    "matchPercentage": 85,
+    "reason": "Rol Junior Web Developer cu dezvoltare .NET/C# pentru aplicații web, potrivit direct competențelor de programare web și inginerie software."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149562729-ai-and-cloud-development-engineer-remote",
@@ -44,116 +44,139 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
-      "AI",
-      "Cloud"
+      "LLM",
+      "cloud computing"
     ],
     "matchPercentage": 85,
-    "reason": "Dezvoltare AI si cloud cu LLM/agent, direct pe competentele tale si nivel potrivit."
+    "reason": "Dezvoltare AI și cloud cu LLM/agenți, potrivire directă cu competențele tale."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
-    "title": "Working Student Embedded ADAS Software",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Toolkit-Consultant--Sophis_REQ0926_0037445",
+    "title": "Toolkit Consultant, Sophis",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T18:04:36.532Z",
+    "status": "scraped",
+    "tags": [
+      "inginerie software",
+      "design patterns"
+    ],
+    "matchPercentage": 68,
+    "reason": "Consultant care proiecteaza si dezvolta componente software custom, potrivit partial pentru un junior/mid in ingineria software."
+  },
+  {
+    "url": "https://apply.workable.com/j/93AABAA821",
+    "title": "Embedded C Software Engineer | Aviation",
+    "company": "GARMIN CLUJ SRL",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:25:27.790Z",
     "status": "scraped",
     "tags": [
-      "computer vision",
-      "machine learning"
+      "Software",
+      "Performanta"
     ],
-    "matchPercentage": 85,
-    "reason": "Working student pe AI/computer vision embedded pentru ADAS, nivel si domeniu potrivite."
+    "matchPercentage": 66,
+    "reason": "Rol de inginerie software embedded în C relevant tehnic, dar nivelul de experiență nu este clar specificat."
   },
   {
-    "url": "https://allcloud.io/careers/co/professional-services/58.472/devops-engineer-hebrew-speaker/",
-    "title": "DevOps Engineer (Hebrew Speaker)",
-    "company": "ALLCLOUD ROMANIA SRL",
+    "url": "https://seniorsoftware.ro/cariere/administrator-it",
+    "title": "Administrator IT",
+    "company": "SENIOR SOFTWARE AGENCY SRL",
     "location": [
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T09:37:32Z",
+    "date": "2026-12-08T17:24:39.426Z",
+    "status": "scraped",
+    "tags": [
+      "cloud Azure",
+      "administrare sisteme"
+    ],
+    "matchPercentage": 65,
+    "reason": "Administrare servere, retea, cloud Azure si SQL se potriveste partial cu competentele de infrastructura si administrare de sisteme."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Technical-Consultant--Sophis_REQ0926_0037444",
+    "title": "Technical Consultant, Sophis",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T18:04:36.532Z",
     "status": "scraped",
     "tags": [
       "DevOps",
-      "Cloud"
+      "cloud"
     ],
-    "matchPercentage": 72,
-    "reason": "Rol DevOps pe AWS cu automatizare și infrastructură cloud, potrivit domeniului tău, dar nivelul nu este explicit junior și cere experiență practică."
+    "matchPercentage": 62,
+    "reason": "Consultant tehnic care implementeaza si administreaza medii si automatizari, apropiat de cloud/DevOps la nivel potrivit."
   },
   {
-    "url": "https://apply.workable.com/j/FACE37AC40",
-    "title": "Manual QA Engineer (Mid-Level)",
-    "company": "SEDONA DIGITAL S.R.L.",
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Engineering-Support-Advisor_REQ1026_0037504",
+    "title": "Associate Engineering Support Advisor",
+    "company": "FINASTRA ROMANIA S.R.L.",
     "location": [
-      "România"
+      "București",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:48:38.083Z",
+    "date": "2026-12-08T18:04:36.532Z",
     "status": "scraped",
     "tags": [
       "testare software",
       "inginerie software"
     ],
-    "matchPercentage": 68,
-    "reason": "Rol de QA manual mid-level relevant pentru testare software, dar implicarea tehnică este mai limitată decât dezvoltarea sau automatizarea."
+    "matchPercentage": 60,
+    "reason": "Rol tehnic de suport produs cu competențe de developer, rezolvare de probleme și testare software."
   },
   {
-    "url": "https://allcloud.io/careers/co/professional-services/EC.379/data-engineer-hebrew-speaker/",
-    "title": "Data Engineer (Hebrew Speaker)",
-    "company": "ALLCLOUD ROMANIA SRL",
+    "url": "https://axon-soft.com/qa-automation/",
+    "title": "QA Automation Engineer",
+    "company": "AXON SOFT SRL",
     "location": [
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T09:37:32Z",
+    "date": "2026-12-08T17:58:15.202Z",
     "status": "scraped",
     "tags": [
-      "Big Data",
-      "Cloud"
+      "testare software",
+      "automatizare"
     ],
-    "matchPercentage": 68,
-    "reason": "Rol de Data Engineer pe AWS cu ETL/ELT și platforme de date cloud, parțial aliniat competențelor tale, dar nivelul real rămâne neclar și orientat spre producție."
+    "matchPercentage": 60,
+    "reason": "Inginer QA automation pe platforme financiare, potrivit partial pe testare software la nivel mid."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3461671",
-    "title": "PROGRAMATOR AJUTOR",
-    "company": "AROBS TRANSILVANIA SOFTWARE S.A.",
+    "url": "https://careers.nttdata.ro/nttdataromania/job/Brasov-QA-Automation-Engineer-with-Test-Architecture-Knowledge-%28German-speaking%29/1464206833/",
+    "title": "QA Automation Engineer with Test Architecture Knowledge (German-speaking)",
+    "company": "NTT DATA ROMANIA S.A.",
     "location": [
-      "CLUJ-NAPOCA",
+      "Brașov",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:15:42.786Z",
+    "date": "2026-12-08T17:52:30.231Z",
     "status": "scraped",
     "tags": [
-      "inginerie software"
+      "testare software",
+      "automatizare"
     ],
-    "matchPercentage": 64,
-    "reason": "Poziție entry-level de programare la companie software, potrivită ca nivel, dar anunțul nu specifică sarcinile tehnice."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3405976",
-    "title": "PROGRAMATOR AJUTOR",
-    "company": "SOBIS AP S.R.L.",
-    "location": [
-      "SIBIU",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:31:12.331Z",
-    "status": "scraped",
-    "tags": [
-      "inginerie software"
-    ],
-    "matchPercentage": 62,
-    "reason": "Rol entry-level de programare potrivit ca nivel, dar descrierea este vagă și nu detaliază tehnologii sau sarcini tehnice concrete."
+    "matchPercentage": 60,
+    "reason": "Inginer QA automation cu testare software, potrivit partial, dar cere cunostinte de arhitectura de test si limba germana."
   }
 ]
