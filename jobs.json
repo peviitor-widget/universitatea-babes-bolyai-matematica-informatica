@@ -8,86 +8,50 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
-      "Computer Vision",
-      "Embedded AI"
+      "computer vision",
+      "machine learning"
     ],
-    "matchPercentage": 90,
-    "reason": "Poziție de working student în software embedded ADAS cu AI/computer vision, potrivită direct profilului tehnic și nivelului."
+    "matchPercentage": 88,
+    "reason": "Working student pe componente AI si computer vision pentru ADAS, potrivire directa cu competentele."
   },
   {
-    "url": "https://jobs.borgdesign.ro/#pos_2",
-    "title": "Junior Web Developer",
-    "company": "BORG DESIGN SRL",
+    "url": "https://seniorsoftware.ro/cariere/laravel-web-developer",
+    "title": "Laravel Web Developer",
+    "company": "SENIOR SOFTWARE AGENCY SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:48:08.779Z",
+    "date": "2026-12-11T19:42:18.541Z",
     "status": "scraped",
     "tags": [
       "programare web",
-      "inginerie software"
+      "web design"
     ],
-    "matchPercentage": 85,
-    "reason": "Rol Junior Web Developer cu dezvoltare .NET/C# pentru aplicații web, potrivit direct competențelor de programare web și inginerie software."
+    "matchPercentage": 70,
+    "reason": "Dezvoltare web cu Laravel se potriveste competentelor de programare web la nivel de entry/mid."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149562729-ai-and-cloud-development-engineer-remote",
-    "title": "AI and Cloud Development Engineer - Remote",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Timișoara",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
-    "status": "scraped",
-    "tags": [
-      "LLM",
-      "cloud computing"
-    ],
-    "matchPercentage": 85,
-    "reason": "Dezvoltare AI și cloud cu LLM/agenți, potrivire directă cu competențele tale."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Toolkit-Consultant--Sophis_REQ0926_0037445",
-    "title": "Toolkit Consultant, Sophis",
-    "company": "FINASTRA ROMANIA S.R.L.",
+    "url": "https://seniorsoftware.ro/cariere/specialist-ui",
+    "title": "Specialist UI",
+    "company": "SENIOR SOFTWARE AGENCY SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T18:04:36.532Z",
+    "date": "2026-12-11T19:42:18.541Z",
     "status": "scraped",
     "tags": [
-      "inginerie software",
-      "design patterns"
+      "web design",
+      "HCI"
     ],
-    "matchPercentage": 68,
-    "reason": "Consultant care proiecteaza si dezvolta componente software custom, potrivit partial pentru un junior/mid in ingineria software."
-  },
-  {
-    "url": "https://apply.workable.com/j/93AABAA821",
-    "title": "Embedded C Software Engineer | Aviation",
-    "company": "GARMIN CLUJ SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:25:27.790Z",
-    "status": "scraped",
-    "tags": [
-      "Software",
-      "Performanta"
-    ],
-    "matchPercentage": 66,
-    "reason": "Rol de inginerie software embedded în C relevant tehnic, dar nivelul de experiență nu este clar specificat."
+    "matchPercentage": 70,
+    "reason": "Implementare de interfete responsive cu HTML/CSS/JS se potriveste competentelor de web design si HCI."
   },
   {
     "url": "https://seniorsoftware.ro/cariere/administrator-it",
@@ -98,85 +62,83 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:24:39.426Z",
+    "date": "2026-12-11T19:42:18.541Z",
     "status": "scraped",
     "tags": [
-      "cloud Azure",
+      "cloud computing",
       "administrare sisteme"
     ],
     "matchPercentage": 65,
-    "reason": "Administrare servere, retea, cloud Azure si SQL se potriveste partial cu competentele de infrastructura si administrare de sisteme."
+    "reason": "Administrare servere, retea si cloud Azure se potriveste competentelor de cloud si administrare sisteme."
   },
   {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Technical-Consultant--Sophis_REQ0926_0037444",
-    "title": "Technical Consultant, Sophis",
-    "company": "FINASTRA ROMANIA S.R.L.",
+    "url": "https://apply.workable.com/j/FACE37AC40",
+    "title": "Manual QA Engineer (Mid-Level)",
+    "company": "SEDONA DIGITAL S.R.L.",
     "location": [
-      "București",
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:11:27.361Z",
+    "status": "scraped",
+    "tags": [
+      "testare software",
+      "verificare si validare"
+    ],
+    "matchPercentage": 65,
+    "reason": "Inginer QA mid-level care aplica direct competentele de testare software si verificare/validare, desi accentul este pe testare manuala."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3405976",
+    "title": "PROGRAMATOR AJUTOR",
+    "company": "SOBIS AP S.R.L.",
+    "location": [
+      "SIBIU",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T18:04:36.532Z",
+    "date": "2026-12-10T21:58:42.600Z",
     "status": "scraped",
     "tags": [
-      "DevOps",
-      "cloud"
+      "inginerie software",
+      "programare"
     ],
     "matchPercentage": 62,
-    "reason": "Consultant tehnic care implementeaza si administreaza medii si automatizari, apropiat de cloud/DevOps la nivel potrivit."
+    "reason": "Rol de programator la nivel de inceput, potrivit pentru un absolvent/student care vrea dezvoltare software."
   },
   {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Engineering-Support-Advisor_REQ1026_0037504",
-    "title": "Associate Engineering Support Advisor",
-    "company": "FINASTRA ROMANIA S.R.L.",
+    "url": "https://seniorsoftware.ro/cariere/web-designer-bucuresti",
+    "title": "Web Designer",
+    "company": "SENIOR SOFTWARE AGENCY SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T18:04:36.532Z",
+    "date": "2026-12-11T19:42:18.541Z",
     "status": "scraped",
     "tags": [
-      "testare software",
-      "inginerie software"
+      "web design",
+      "HCI"
     ],
     "matchPercentage": 60,
-    "reason": "Rol tehnic de suport produs cu competențe de developer, rezolvare de probleme și testare software."
+    "reason": "Web design cu UI/UX foloseste partial competentele de web design, desi include si marketing digital."
   },
   {
-    "url": "https://axon-soft.com/qa-automation/",
-    "title": "QA Automation Engineer",
-    "company": "AXON SOFT SRL",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150104699-working-student-production-it",
+    "title": "Working Student Production IT",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "Cluj-Napoca",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-08T17:58:15.202Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
-      "testare software",
-      "automatizare"
+      "administrare sisteme",
+      "cloud computing"
     ],
     "matchPercentage": 60,
-    "reason": "Inginer QA automation pe platforme financiare, potrivit partial pe testare software la nivel mid."
-  },
-  {
-    "url": "https://careers.nttdata.ro/nttdataromania/job/Brasov-QA-Automation-Engineer-with-Test-Architecture-Knowledge-%28German-speaking%29/1464206833/",
-    "title": "QA Automation Engineer with Test Architecture Knowledge (German-speaking)",
-    "company": "NTT DATA ROMANIA S.A.",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:52:30.231Z",
-    "status": "scraped",
-    "tags": [
-      "testare software",
-      "automatizare"
-    ],
-    "matchPercentage": 60,
-    "reason": "Inginer QA automation cu testare software, potrivit partial, dar cere cunostinte de arhitectura de test si limba germana."
+    "reason": "Working student in IT Production cu activitate pe infrastructura IT, potrivit ca nivel si partial ca domeniu."
   }
 ]
